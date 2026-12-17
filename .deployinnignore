@@ -1,0 +1,13 @@
+/apps
+/packages
+/docs
+/docker-compose.yml
+/package.json
+/pnpm-lock.yaml
+/pnpm-workspace.yaml
+/tsconfig.base.json
+/README.md
+/frontend/node_modules
+/backend/node_modules
+/frontend/dist
+/backend/dist
